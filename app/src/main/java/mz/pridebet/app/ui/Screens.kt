@@ -379,7 +379,7 @@ private fun LoginScreen(
                     value = state.phone,
                     onValueChange = onPhoneChange,
                     modifier = Modifier.fillMaxWidth(),
-                    placeholder = { Text("84 917 2519", color = Color(0xFF7E7771)) },
+                    placeholder = { Text("84 XXX XXXX", color = Color(0xFF7E7771)) },
                     leadingIcon = { Icon(Icons.Rounded.PhoneAndroid, contentDescription = null, tint = BurntOrangeLight) },
                     singleLine = true,
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Phone, imeAction = ImeAction.Next),
