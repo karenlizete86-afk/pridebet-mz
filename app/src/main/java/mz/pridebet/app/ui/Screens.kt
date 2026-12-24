@@ -101,7 +101,7 @@ import java.util.Date
 import java.util.Locale
 
 @Composable
-fun PrideBetApp(viewModel: AppViewModel) {
+fun AccountContent(viewModel: AppViewModel) {
     val session = viewModel.session
     val splashDone = viewModel.splashDone
 

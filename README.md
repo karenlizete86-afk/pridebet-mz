@@ -1,5 +1,11 @@
 # PRIDEBET MZ
 
+## 1.1 — menu e interface Aviator nativa
+
+Menu, relógio móvel de Maputo e tela Kotlin/Compose implementados. A sessão HTTP utiliza as chamadas capturadas. **Apostas/cashout não estão operacionais**: a captura não inclui URL/handshake/autenticação do WebSocket Aviator nem o comando completo de cashout.
+
+[Estado e limites da integração](docs/AVIATOR-NATIVO.md).
+
 Importação do projeto Android, dos mockups e das ferramentas CDP fornecidos pelo proprietário.
 
 - Código Android/Gradle na raiz, sem alteração da lógica da aplicação.
