@@ -6,6 +6,10 @@ Menu, relógio móvel de Maputo e tela Kotlin/Compose implementados. A sessão H
 
 [Estado e limites da integração](docs/AVIATOR-NATIVO.md).
 
+Validação: [30 testes unitários + 8 de interface aprovados no GitHub Actions](https://github.com/karenlizete86-afk/pridebet-mz/actions/runs/51538304777), sem conta real ou transações.
+
+<img src="docs/images/native-menu.png" width="240" alt="Menu nativo" /> <img src="docs/images/native-clock.png" width="240" alt="Relógio flutuante e Aviator pendente" />
+
 Importação do projeto Android, dos mockups e das ferramentas CDP fornecidos pelo proprietário.
 
 - Código Android/Gradle na raiz, sem alteração da lógica da aplicação.

@@ -43,3 +43,21 @@ Testes HTTP usam MockWebServer local, dados fictícios e nenhuma conta PrideBet.
 Testes de interface abrem menu, tela, relógio, navegação e verificam os controlos bloqueados.
 Resultados e capturas devem ser consultados na execução correspondente; a presença deste documento
 não significa que o CI já tenha passado.
+
+## Resultado da validação entregue
+
+- Código/APK verificado: commit `063c81e56ceedb38b3e5166e15f5b8ea4c74b5db`.
+- [Execução final](https://github.com/karenlizete86-afk/pridebet-mz/actions/runs/51538304777): sucesso.
+- 30 testes unitários passaram; 8 testes instrumentados passaram no Android 14/API34.
+- Build e emulador executados exclusivamente no GitHub Actions.
+- Capturas reais do emulador: menu, Aviator pendente e relógio arrastado. Sem edição visual.
+- Nenhum login em conta real, aposta, cashout ou validação de feed WS ao vivo foi realizado.
+- Auditoria adicional dos rótulos nos frames fornecidos: enviados `PING_REQUEST`, `betHandler` e `betHistoryHandler`;
+  recebido `cashOut`. Receber um evento de cashout não comprova o formato de um pedido de cashout do cliente.
+
+O único ajuste em conteúdo antigo da tela de login foi substituir o telefone de exemplo por `84 XXX XXXX`.
+As barras do sistema passaram a usar ícones claros para legibilidade no tema escuro.
+
+![Menu nativo](images/native-menu.png)
+![Aviator: ligação de jogo pendente](images/native-aviator.png)
+![Horário flutuante](images/native-clock.png)
